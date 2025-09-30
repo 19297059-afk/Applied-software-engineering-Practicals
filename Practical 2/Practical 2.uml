@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Lcr1AJ3mEfCo84Pa09V0OQ" name="Practical 2">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_LmssoJ3mEfCo84Pa09V0OQ">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="_6Evm4J3nEfCo84Pa09V0OQ" name="Artifact2" useCase="_VsvoMJ3pEfCo84Pa09V0OQ _dqoEwJ3pEfCo84Pa09V0OQ _fY3vQJ3pEfCo84Pa09V0OQ _iAstIJ3pEfCo84Pa09V0OQ _jzuJ8J3pEfCo84Pa09V0OQ">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_VsvoMJ3pEfCo84Pa09V0OQ" name="FindProductLocation" subject="_6Evm4J3nEfCo84Pa09V0OQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_dqoEwJ3pEfCo84Pa09V0OQ" name="OrderProduct" subject="_6Evm4J3nEfCo84Pa09V0OQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_fY3vQJ3pEfCo84Pa09V0OQ" name="MakeReview" subject="_6Evm4J3nEfCo84Pa09V0OQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_iAstIJ3pEfCo84Pa09V0OQ" name="ViewProductInfo" subject="_6Evm4J3nEfCo84Pa09V0OQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_jzuJ8J3pEfCo84Pa09V0OQ" name="MakePayment" subject="_6Evm4J3nEfCo84Pa09V0OQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_sM7tEJ3oEfCo84Pa09V0OQ" name="Customer"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_mCkAEJ3pEfCo84Pa09V0OQ" memberEnd="_mC27AJ3pEfCo84Pa09V0OQ _mC4wMJ3pEfCo84Pa09V0OQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_mCu_MJ3pEfCo84Pa09V0OQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_mCu_MZ3pEfCo84Pa09V0OQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_mC27AJ3pEfCo84Pa09V0OQ" name="findproductlocation" type="_VsvoMJ3pEfCo84Pa09V0OQ" association="_mCkAEJ3pEfCo84Pa09V0OQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_mC4wMJ3pEfCo84Pa09V0OQ" name="customer" type="_sM7tEJ3oEfCo84Pa09V0OQ" association="_mCkAEJ3pEfCo84Pa09V0OQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_n5DnoJ3pEfCo84Pa09V0OQ" memberEnd="_n5Fc0p3pEfCo84Pa09V0OQ _n5Gq8J3pEfCo84Pa09V0OQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_n5Fc0J3pEfCo84Pa09V0OQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_n5Fc0Z3pEfCo84Pa09V0OQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_n5Fc0p3pEfCo84Pa09V0OQ" name="orderproduct" type="_dqoEwJ3pEfCo84Pa09V0OQ" association="_n5DnoJ3pEfCo84Pa09V0OQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_n5Gq8J3pEfCo84Pa09V0OQ" name="customer" type="_sM7tEJ3oEfCo84Pa09V0OQ" association="_n5DnoJ3pEfCo84Pa09V0OQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_onurgJ3pEfCo84Pa09V0OQ" memberEnd="_onvSkp3pEfCo84Pa09V0OQ _onvSk53pEfCo84Pa09V0OQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_onvSkJ3pEfCo84Pa09V0OQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_onvSkZ3pEfCo84Pa09V0OQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_onvSkp3pEfCo84Pa09V0OQ" name="makereview" type="_fY3vQJ3pEfCo84Pa09V0OQ" association="_onurgJ3pEfCo84Pa09V0OQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_onvSk53pEfCo84Pa09V0OQ" name="customer" type="_sM7tEJ3oEfCo84Pa09V0OQ" association="_onurgJ3pEfCo84Pa09V0OQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_qy90AJ3pEfCo84Pa09V0OQ" name="Extend" client="_iAstIJ3pEfCo84Pa09V0OQ" supplier="_VsvoMJ3pEfCo84Pa09V0OQ"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_sKiD4J3pEfCo84Pa09V0OQ" name="Include" client="_dqoEwJ3pEfCo84Pa09V0OQ" supplier="_jzuJ8J3pEfCo84Pa09V0OQ"/>
+</uml:Model>
